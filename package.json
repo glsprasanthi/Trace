@@ -1,0 +1,8 @@
+{
+  "name": "trace",
+  "version": "0.0.1",
+  "description": "Adaptive personal progress manager that reschedules around your life, not the other way around",
+  "private": true,
+  "workspaces": ["shared", "server", "client"],
+  "license": "MIT"
+}
